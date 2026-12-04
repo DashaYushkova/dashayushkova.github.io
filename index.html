@@ -196,6 +196,12 @@ input[type=range]:focus-visible{outline:2px solid #c8392a;outline-offset:2px;bor
 .done{background:var(--pink);color:#fff}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:30;background:#2a1d3b;color:var(--ink);border:1px solid rgba(240,163,160,.5);padding:12px 18px;border-radius:14px;font-size:15px;max-width:calc(100vw - 32px);opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.on{opacity:1}
+.about{border-top:1px solid var(--line);padding:clamp(28px,4vw,48px) 0 72px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}
+.about h2{font-size:clamp(28px,4vw,36px);margin-bottom:14px}
+.about ul{margin:0;padding-left:1.2em;color:var(--mut)}
+.about li{margin-bottom:8px}
+.about a{color:var(--rose);text-underline-offset:2px}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.book{grid-template-columns:minmax(0,1fr)}aside{position:static}}
 @media(max-width:600px){.frame{padding:6px;border-radius:16px}.grid,.wd{gap:4px}.wd{font-size:12px}.legend .note{margin-left:0}.arrow{display:none}.mtabs{margin:0 -4px}.veil{padding:0;align-items:flex-end}.sheet{border-radius:22px 22px 0 0;max-height:92svh;padding-bottom:max(20px,env(safe-area-inset-bottom))}.sc{grid-template-columns:minmax(0,1fr) 2.2em}.sc label{grid-column:1/-1;margin-bottom:-10px}.row{grid-template-columns:6.4em minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.leaf{transition:none}.door.today .tag,.door.shake,.veil.on{animation:none}}
@@ -276,6 +282,31 @@ input[type=range]:focus-visible{outline:2px solid #c8392a;outline-offset:2px;bor
 <div class="msg" id="lMsg" role="status"></div>
 </div>
 </aside>
+</section>
+<section class="about">
+<div>
+<h2>Как устроен календарь</h2>
+<ul>
+<li>Старт 1 января 2027. До этого все окна заперты, а над календарём идёт обратный отсчёт. Потом календарь каждый год начинается заново 1 января.</li>
+<li>У каждого месяца своя тема. Она открывается 1-го числа этого месяца.</li>
+<li>В будни короткие вопросы на пару минут, каждый день недели со своей стороны. По воскресеньям окна побольше.</li>
+<li>Последние дни месяца отведены под его завершение. Есть и несколько особых дат, но какие, пусть останется сюрпризом.</li>
+<li>У каждого месяца свой пейзаж с тем же городком, что в <a href="https://dashayushkova.github.io/itogi/" target="_blank" rel="noopener">«Итогах года»</a>: снег, оттепель, цветение, светлячки, звездопад, листопад, туман, огни.</li>
+<li>Как в «Итогах года», здесь есть переключатель рода, книга года, скачивание ответов, копия ответов и письмо от ИИ. Только письмо приходит в конце каждого месяца, а 31 декабря ещё и обо всём годе.</li>
+<li>Ежедневное напоминание можно добавить в календарь на телефоне или компьютере. Когда начнётся следующий год, под заголовком появится переключатель года.</li>
+<li>Если найти сайт посреди года, прошлые окна будут доступны по желанию и не будут считаться пропущенными.</li>
+</ul>
+</div>
+<div>
+<h2>Личные данные</h2>
+<ul>
+<li>Сайт не собирает и не хранит личные данные. Здесь нет регистрации, аккаунтов, аналитики, счётчиков посещений и рекламы.</li>
+<li>Ответы хранятся только в браузере на твоём устройстве и никуда не отправляются. Ни автор календаря, ни GitHub, где лежит сайт, их не видят.</li>
+<li>Копия ответов — это файл, который ты скачиваешь и хранишь где хочешь. Без неё ответы не восстановить: после очистки браузера или смены телефона они пропадут.</li>
+<li>Письмо от ИИ работает, только если ты копируешь ответы и вставляешь их в чат. Без этого шага они не покидают устройство.</li>
+<li>Единственное, что страница загружает со стороны, — шрифты Google Fonts, как и многие сайты.</li>
+</ul>
+</div>
 </section>
 </div>
 <div class="veil" id="veil"><section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sht"></section></div>
