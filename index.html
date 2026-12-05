@@ -142,7 +142,9 @@ label.btn:focus-within{outline:3px solid var(--acc);outline-offset:2px}
 .vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
 .card textarea{width:100%;margin-top:12px;min-height:140px;font:16px/1.55 "Golos Text",sans-serif;color:var(--ink);background:#170f24;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;resize:vertical}
 .card textarea:focus,.card select:focus,.card input:focus{outline:none;border-color:var(--rose)}
-.card select,.card input[type=time]{width:100%;min-height:44px;background:#170f24;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;margin-top:4px}
+.card select,.card input[type=time]{display:block;width:100%;max-width:100%;min-width:0;min-height:44px;background:#170f24;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;margin-top:4px}
+.card input[type=time]{-webkit-appearance:none;appearance:none;text-align:left}
+.card input[type=time]::-webkit-date-and-time-value{text-align:left;margin:0}
 .card .fl2{display:block;font-size:14px;color:var(--mut);margin-top:6px}
 .steps{margin:0 0 6px;padding-left:1.3em;color:var(--ink);font-size:15px}
 .steps li{margin-bottom:8px}
@@ -291,8 +293,6 @@ input[type=range]:focus-visible{outline:2px solid #c8392a;outline-offset:2px;bor
 <li>У каждого месяца своя тема. Она открывается 1-го числа текущего месяца.</li>
 <li>В будни короткие вопросы на пару минут, каждый день недели со своей стороны. По воскресеньям окна побольше.</li>
 <li>Последние дни месяца отведены под его завершение. Есть и несколько особых дат, но какие, пусть останется сюрпризом.</li>
-<li>У каждого месяца свой пейзаж с одним и тем же городком: снег, оттепель, цветение, светлячки, звездопад, листопад, туман, огни.</li>
-<li>Здесь есть переключатель рода, книга года, скачивание ответов и копия ответов. А в конце каждого месяца появляется кое-что ещё.</li>
 <li>Ежедневное напоминание можно добавить в календарь на телефоне или компьютере. Когда начнётся следующий год, под заголовком появится переключатель года.</li>
 <li>Если найти сайт посреди года, прошлые окна будут доступны по желанию и не будут считаться пропущенными.</li>
 </ul>
